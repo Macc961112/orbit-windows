@@ -69,7 +69,6 @@ partial class Orbit
         ShowActivated = false;
         FontFamily = mainBar.FontFamily;
         WindowStartupLocation = WindowStartupLocation.Manual;
-        Owner = mainBar;
         AllowDrop = true;
         Drop += (a, b) =>
         {
@@ -157,15 +156,6 @@ partial class Orbit
             liveTime.Text = clock.Text;
         if (liveNet != null)
             liveNet.Text = down.Text + "        " + up.Text;
-        RectI q;
-        var h = GetForegroundWindow();
-        var s = screen.Bounds;
-        bool full = h != handle && GetWindowLong(h, -16) != 0 && (GetWindowLong(h, -16) & 0x00C00000) == 0 && GetWindowRect(h, out q) && q.l == s.Left && q.t == s.Top && q.r == s.Right && q.b == s.Bottom && WindowCaption(h) != "Program Manager" && WindowCaption(h) != "";
-        if (panel == null)
-        {
-            Opacity = full ? 0 : 1;
-            IsHitTestVisible = !full;
-        }
     }
 
     [DllImport("user32", CharSet = CharSet.Unicode)]
@@ -174,7 +164,7 @@ partial class Orbit
     static extern bool PostMessage(IntPtr h, int id, IntPtr wp, IntPtr lp);
     static void Upgrade()
     {
-        string old = P.Combine(root, "Orbit.exe");
+        string old = P.Combine(root, "Orbit4.exe");
         EnumWindows((h, p) =>
         {
             if (WindowCaption(h) != "Orbit")

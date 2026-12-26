@@ -1,8 +1,12 @@
-# Orbit 4.0 para Windows
+# Orbit 4.0.1 para Windows
 
 Barra de tareas portátil con menú Inicio propio, agrupación por aplicación y medidores de rendimiento en cada monitor. Escrita en C# y WPF para Windows x64.
 
-**[Probar la demo](https://macc961112.github.io/orbit-windows/)** · [Descargar Orbit 4.0 para Windows x64](https://macc961112.github.io/orbit-windows/Orbit-4.0-Windows-x64.zip) · [Guía de uso](src/LEEME.txt)
+**[Probar la demo](https://macc961112.github.io/orbit-windows/)** · [Descargar Orbit 4.0.1 para Windows x64](https://macc961112.github.io/orbit-windows/Orbit-4.0.1-Windows-x64.zip) · [Guía de uso](src/LEEME.txt)
+
+## Modo juego
+
+Orbit se oculta en el monitor del juego activo o de la aplicación a pantalla completa. Vuelve al cambiar a otra ventana de escritorio. Ctrl + Alt + F10 activa o desactiva la ocultación manual de todas las barras de Orbit. La detección automática sigue activa al desactivar el modo manual.
 
 ## Primer uso
 
@@ -37,10 +41,11 @@ La web estática se publica desde `docs` con GitHub Pages.
 
 ## Verificar el paquete
 
-SHA-256 de `Orbit-4.0-Windows-x64.zip`
+SHA-256 de `Orbit-4.0.1-Windows-x64.zip`
 
 ```text
-548C40061772AE8105B46DDC7133F0220BA3338470B6823A6663976FB48F2F06
+6A4D3B81CC7ECD1002490FC23C83F1BC80FC11E045005D04BB14A757B52BAED1
 ```
 
-Puedes compararlo usando `Get-FileHash .\Orbit-4.0-Windows-x64.zip` en PowerShell.
+Puedes compararlo usando `Get-FileHash .\Orbit-4.0.1-Windows-x64.zip` en PowerShell.
+

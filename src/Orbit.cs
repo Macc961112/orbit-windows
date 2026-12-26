@@ -578,7 +578,10 @@ partial class Orbit : Window
         {
             LayoutScreens();
             if (!testing)
+            {
                 WatchStart();
+                BeginGameMode();
+            }
         };
         ContentRendered += (sender, eventArgs) =>
         {
@@ -588,6 +591,7 @@ partial class Orbit : Window
         Closing += (sender, eventArgs) =>
         {
             shutting = true;
+            foreach (var bar in bars.Skip(1).ToArray()) bar.Close();
             if (winHook != IntPtr.Zero)
                 UnhookWindowsHookEx(winHook);
             StopGuard();
@@ -668,6 +672,7 @@ partial class Orbit : Window
             emergency = !test && RegisterHotKey(handle, 2, 16387, 122);
             if (!test)
                 RegisterHotKey(handle, 3, 16387, 32);
+            if (!test) RegisterHotKey(handle, 4, 16387, 121);
             hot = test || RegisterHotKey(handle, 1, 16385, 81);
             src.AddHook(delegate (IntPtr h, int msg, IntPtr wp, IntPtr lp, ref bool done)
             {
@@ -676,7 +681,13 @@ partial class Orbit : Window
                 if (msg == 786)
                 {
                     var target = Here();
-                    if (wp.ToInt32() == 3)
+                    if (wp.ToInt32() == 4)
+                    {
+                        manualHide = !manualHide;
+                        if (!manualHide) foreach (var bar in bars) bar.SetGameVisibility(false);
+                        CheckForeground();
+                    }
+                    else if (wp.ToInt32() == 3)
                         target.Navigate(Home);
                     else if (wp.ToInt32() == 2)
                         ToggleBar();
@@ -732,6 +743,7 @@ partial class Orbit : Window
                 Build();
                 UpdateLayout();
                 Capture(this, "Bar4.png");
+                TestGameMode(report);
                 File.WriteAllLines("check.log", report);
                 Close();
             }

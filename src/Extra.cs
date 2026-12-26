@@ -70,7 +70,8 @@ partial class Orbit
                         age.Restart();
                     if (age.ElapsedMilliseconds > 5500)
                         break;
-                    if (!IsWindowVisible(owner) || IsIconic(owner))
+                    // SW_HIDE is intentional in game mode. The heartbeat detects failures.
+                    if (IsIconic(owner))
                         break;
                     var bars = Bars().ToArray();
                     if (bars.Any(IsWindowVisible))

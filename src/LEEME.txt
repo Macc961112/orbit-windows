@@ -1,4 +1,4 @@
-ORBIT 4.0  /  Windows x64
+ORBIT 4.0.1  /  Windows x64
 Extrae el paquete completo en una carpeta con permiso de escritura. Abre Orbit.exe.
 Orbit se muestra en cada monitor y oculta las barras de Windows mientras está activo. Mantiene el Explorador y no cambia el inicio de sesión. Windows puede reservar parte del borde al maximizar aplicaciones.
 Pulsa la tecla Windows sola para abrir Inicio en la pantalla del puntero. También puedes usar la casita o Ctrl + Alt + Espacio. Las combinaciones como Win + E se pasan a Windows. El control de la tecla Windows se desactiva al restaurar la barra del sistema y no guarda lo que escribes.
@@ -12,3 +12,5 @@ Ctrl + Alt + F11 muestra u oculta las barras de Windows. Elige Salir y restaurar
 Los ajustes se guardan en orbit.ini y orbit-settings.txt en la misma carpeta. El diagnóstico orbit-layout.log indica dimensiones y visibilidad al iniciar.
 Para recompilar con .NET Framework 4.x cierra Orbit y ejecuta build.cmd. El resultado se llama Orbit.exe.
 
+
+Orbit se oculta en el monitor del juego activo o de la aplicación a pantalla completa. Vuelve al cambiar a otra ventana de escritorio. Ctrl + Alt + F10 activa o desactiva la ocultación manual de todas las barras de Orbit. La detección automática sigue activa al desactivar el modo manual.
