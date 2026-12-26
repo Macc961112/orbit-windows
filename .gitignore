@@ -1,0 +1,11 @@
+*.ini
+*.log
+*.exe
+*.pdb
+orbit-settings.txt
+src/*.png
+.vs/
+bin/
+obj/
+Thumbs.db
+.DS_Store

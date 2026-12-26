@@ -1,0 +1,14 @@
+ORBIT 4.0  /  Windows x64
+Extrae el paquete completo en una carpeta con permiso de escritura. Abre Orbit.exe.
+Orbit se muestra en cada monitor y oculta las barras de Windows mientras está activo. Mantiene el Explorador y no cambia el inicio de sesión. Windows puede reservar parte del borde al maximizar aplicaciones.
+Pulsa la tecla Windows sola para abrir Inicio en la pantalla del puntero. También puedes usar la casita o Ctrl + Alt + Espacio. Las combinaciones como Win + E se pasan a Windows. El control de la tecla Windows se desactiva al restaurar la barra del sistema y no guarda lo que escribes.
+Alt + Q abre la búsqueda si el atajo está disponible. Busca aplicaciones, ventanas y elementos recientes. Esc cierra los paneles.
+Una línea bajo el icono indica que la aplicación está abierta. Un clic activa o minimiza la ventana. Si hay varias, el contador y el selector permiten elegir. Con el botón derecho puedes desanclar, abrir de nuevo o anclar una aplicación compatible. En aplicaciones alojadas por otros procesos la agrupación puede variar. Las pantallas comparten la misma lista de ventanas.
+Arrastra archivos y carpetas a la barra o usa la estrella para gestionar favoritos y marcadores HTTPS. Los ocho primeros favoritos aparecen directamente. Los espacios Trading, Desarrollo y Edición permiten abrir un grupo de accesos.
+La tuerca abre Ajustes rápidos. Permite cambiar de tema, ordenar módulos, colocar la barra arriba o abajo y cambiar entre modo compacto y ancho completo. Estos cambios se aplican a todas las pantallas.
+Los indicadores muestran CPU, GPU, RAM y TEMP. TEMP es la temperatura de la primera GPU NVIDIA disponible, en °C. Pulsa los indicadores para consultar la VRAM, el consumo de la GPU y el almacenamiento. El tráfico suma las interfaces activas y puede contar dos veces algunas conexiones VPN.
+Rueda sobre el altavoz para volumen, botón derecho para silenciar y clic para Sonido. El portapapeles usa el historial de Windows. Apagar y reiniciar requieren confirmación.
+Ctrl + Alt + F11 muestra u oculta las barras de Windows. Elige Salir y restaurar Windows en la tuerca para cerrar Orbit. Un proceso auxiliar recupera las barras si la ventana deja de responder. Si ambos procesos se interrumpen a la vez, abre Recuperar.cmd.
+Los ajustes se guardan en orbit.ini y orbit-settings.txt en la misma carpeta. El diagnóstico orbit-layout.log indica dimensiones y visibilidad al iniciar.
+Para recompilar con .NET Framework 4.x cierra Orbit y ejecuta build.cmd. El resultado se llama Orbit.exe.
+
